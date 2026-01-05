@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #121212);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Player */
+.player {
+    width: 320px;
+    background: #181818;
+    border-radius: 20px;
+    padding: 20px;
+    color: #fff;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* Album Cover */
+.cover {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.cover img {
+    width: 100%;
+    transition: transform 0.5s;
+}
+
+.cover:hover img {
+    transform: scale(1.05);
+}
+
+/* Song Info */
+.info {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.info h2 {
+    font-size: 1.2rem;
+}
+
+.info p {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+/* Progress */
+.progress-container {
+    width: 100%;
+    height: 6px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.progress {
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(90deg, #1db954, #1ed760);
+    transition: width 0.3s;
+}
+
+.progress-container:hover .progress {
+    width: 60%;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #aaa;
+    margin: 6px 0 15px;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.control {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.control:hover {
+    transform: scale(1.2);
+    color: #1db954;
+}
+
+.play {
+    font-size: 2rem;
+    background: #1db954;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    color: #000;
+}
+
+.play:hover {
+    background: #1ed760;
+}
+
+/* Volume */
+.volume {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.volume-bar {
+    flex: 1;
+    height: 5px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.volume-level {
+    width: 70%;
+    height: 100%;
+    background: #1db954;
+    transition: width 0.3s;
+}
+
+.volume-bar:hover .volume-level {
+    width: 90%;
+}
